@@ -16,21 +16,21 @@ Este documento busca exclusivamente oferecer um entendimento amplo e unificado a
 
 ## 2.1  Oportunidades de Negócios
 
-No contexto da instituição  , surge a necessidade de renovar o sistema de advertencias durante o período e o delineamento de novas ações que possam ser realizadas em casos semelhantes, como também a necessidade de plataformas que possibilitem tratar de problemas criados pela situação vivenciada. Pensando nisso a Plataforma online para  acesssar o sistema sem precisar procurar os superiores , uma vez que , se utilize  tanto para os responsáveis , como  para profissionais, como para marcação de atendimento para ambas as partes  e também contar com uma análise de dados em tempo real.
+No contexto da instituição  , surge a necessidade de renovar o sistema de advertência durante o período e o delineamento de novas ações que possam ser realizadas em casos semelhantes, como também a necessidade de plataformas que possibilitem tratar de problemas criados pela situação vivenciada. Pensando nisso a Plataforma online para  acessar o sistema sem precisar procurar os superiores , uma vez que , se utilize  tanto para os responsáveis , como  para profissionais, como para marcação de atendimento para ambas as partes  e também contar com uma análise de dados em tempo real.
 
 ## 2.2  Instrução do Problema  
 
 O problema é criar um sistema de advertência que alerta os pais quando  o filho recebe uma advertência ou , que foi suspenso sem precisar procurar a secretaria de educação .
-Que afeta  Os responsaveis que, graças a falha de comunicação , precisam buscar a  direção de ensino pra serem relatados do problema . Além de afetar a todos em geral, uma vez que são necessárias mais etaapas para serem informados da situação atual .
-O impacto do problema é | Que devido a falha do sistema , muitas pessoas estão sendo avusas em relação as ocorrencias dos filhos.
-Uma solução bem sucedida incluiria | Uma plataforma que permitisse aos profissionais gerenciar o sistema academico escolar do filho . E que permita que gestores tenham informações em tempo real  a partir dos dados da plataforma.
+Que afeta  Os responsáveis que, graças a falha de comunicação , precisam buscar a  direção de ensino pra serem relatados do problema . Além de afetar a todos em geral, uma vez que são necessárias mais etapas para serem informados da situação atual .
+O impacto do problema é | Que devido a falha do sistema , muitas pessoas estão sendo avulsas em relação as ocorrência dos filhos.
+Uma solução bem sucedida incluiria | Uma plataforma que permitisse aos profissionais gerenciar o sistema acadêmico escolar do filho . E que permita que gestores tenham informações em tempo real  a partir dos dados da plataforma.
 
 # 3. Descrição da Parte Interessada e do Usuário
 
 Nome | Descrição | Função
 -- | -- | --
-Secretaria de Educação| Desenvolver projetos, programas e eventos escolares; Fomentar uma comunicação transparente e contínua com outros setores da prefeitura, com a população e com a imprensa local, por meio da criação e envio de memorandos e releases. | Grupo que planejar, executar e supervisionar políticas educacionais, assegurando o direito à educação e a qualidade do ensino 
-Coodernador | É um profissional que lidera e gerencia equipes ou projetos, sendo responsável por organizar e direcionar atividades para atingir objetivos específicos. | É um profissional que lidera e gerencia equipes ou projetos, sendo responsável por organizar e direcionar atividades para atingir objetivos específicos.
+Secretaria de Educação| Desenvolver projetos, programas e eventos escolares; Fomentar uma comunicação transparente e contínua com outros setores da prefeitura, com a população e com a imprensa local, por meio da criação e envio de memorandos e releases. | Grupo que planejar, executar e supervisionar políticas educacionais, assegurando o direito à educação e a qualidade do ensino .
+O coodernador | É um profissional que lidera e gerencia equipes ou projetos, sendo responsável por organizar e direcionar atividades para atingir objetivos específicos. | É um profissional que lidera e gerencia equipes ou projetos, sendo responsável por organizar e direcionar atividades para atingir objetivos específicos.
 Diretor  | Um "diretor" é uma pessoa que lidera e administra uma organização, instituição ou projeto, tendo a responsabilidade de planejar, organizar e controlar suas atividades. | Um diretor supervisiona e gerencia as atividades de uma organização ou setor, estabelecendo estratégias, definindo metas e garantindo que os recursos sejam alocados de forma eficaz. As funções incluem liderar equipes, tomar decisões, gerenciar orçamentos e representar a empresa perante o cliente. 
 
 ## 3.2 Resumo dos Usuários
@@ -53,21 +53,21 @@ Para facilitar e tornar-lo mais eficiente para a direção de ensino. e os respo
 
 Benefício para o cliente | Recursos de Suporte
 -- | --
-Armazenamento de informações dos estudantes , supervisão do ensino, registro de ocorrência de forma digital | Elimina o uso de papéis bem como a facilidade de ter todas as informações agrupadas em uma só plataforma
+Armazenamento de informações dos estudantes , supervisão do ensino, registro de ocorrência de forma digital | Elimina o uso de papéis bem como a facilidade de ter todas as informações agrupadas em uma só plataforma.
 Acesso à distância  do currículo do aluno | Por se tratar de uma plataforma web não existe a obrigatoriedade de  atendimento presencial 
-Análise em tempo real das informações da comunidade | Sistema atualizado em tempo real das informações dos estudantes
+Análise em tempo real das informações da comunidade | Sistema atualizado em tempo real das informações dos estudantes.
 
 # 5. Recursos do Produto(Funcionalidades)
 
 O sistema dispõe das seguintes funcionalidades:
 
-Identificação e Detecção;
+* Identificação e Detecção;
 
-Alerta e Notificação;
+* Alerta e Notificação;
 
-Medida Educativa/Corretiva;
+* Medida Educativa/Corretiva;
 
-
+ 
 # 6. Casos de Uso
 
 * Indisciplina e desrespeito: Conversas excessivas em sala de aula, interrupção do professor, grosseria e falta de respeito com a comunidade escolar;
@@ -86,15 +86,15 @@ Medida Educativa/Corretiva;
 
 ## 6.2 Fluxo de Casos de Uso
 
-Aluno: O aluno quando recebe uma advertência da escola , recebera um aviso do sistema e precisara informar o pai ou do responsável da advertência.
+* Aluno: O aluno quando recebe uma advertência da escola , recebera um aviso do sistema e precisara informar o pai ou do responsável da advertência;
 
-Pais ou responsável :
+* Pais ou responsável : Entra no sistema , ou , Se direciona para a coodernação para se informa sobre a ocorrência/advertência do aluno;
 
-Professor:
+* Professor: Será o Responsável por aplicar a advertência ao aluno;
 
-Coodernador:
+* O coordenador : Avisa aos Pais ou responsável do aluno sobre o motivo de terem imposto a advertência no aluno;
 
-Diretor:
+* Diretor: Sera encarregado de impor o veredito final da advertência , afirmando se o aluno foi expluso ou suspenso por tempo determinado.
 
 #7. Restrições
 
@@ -267,7 +267,7 @@ Algumas escolas exigem que advertências sejam guardadas por um período mínimo
 
 * Proteção contra invasões e falhas (backup, firewall, etc.);
 
-* Privacidade (LGPD);
+* Privacidade;
 
 * Acesso restrito apenas a pessoas autorizadas;
 
@@ -283,7 +283,7 @@ Algumas escolas exigem que advertências sejam guardadas por um período mínimo
 
 * Registro confiável e não alterável de advertências.
 
-# Operacionais :
+### Operacionais :
 
 * Sistema deve funcionar com a infraestrutura da escola ;
 
