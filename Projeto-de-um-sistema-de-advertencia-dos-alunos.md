@@ -129,17 +129,17 @@ Responsável/Aluno (visualização limitada);
 
 # Disponibilidade e Confiabilidade :
 
-Deve funcionar mesmo em ambientes com internet instável.
+* Deve funcionar mesmo em ambientes com internet instável;
 
-Sistema precisa registrar dados com segurança para evitar perda de informações disciplinares.
+* Sistema precisa registrar dados com segurança para evitar perda de informações disciplinares;
 
-* Privacidade (LGPD)
+*  Privacidade;
 
-Dados de comportamento e advertências são sensíveis → precisam ser protegidos.
+* Dados de comportamento e advertências são sensíveis → precisam ser protegidos;
 
-Coleta mínima de dados necessários.
+* Coleta mínima de dados necessários;
 
-Informar pais/alunos sobre como os dados são armazenados e usados.
+* Informar pais/alunos sobre como os dados são armazenados e usados.
 
  # Acesso Restrito:
 
