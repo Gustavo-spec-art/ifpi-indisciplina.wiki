@@ -90,11 +90,13 @@ Medida Educativa/Corretiva;
 Nome | Descrição
 -- | --
 
+Aluno| O aluno quando recebe uma advertência da escola , recebera um aviso do sistema e precisara informar o pai ou do responsável da advertência.
+
 #7. Restrições
 
-## 7.1 Restrições de Design
+### 7.1 Restrições de Design
 
-# Restrições Técnicas
+### Restrições Técnicas
 
 * Infraestrutura
 
@@ -102,7 +104,7 @@ O sistema deve funcionar com a infraestrutura disponível na escola (rede local,
 
 Necessidade de compatibilidade com diferentes dispositivos (computadores administrativos, tablets, celulares de professores).
 
-# Integração:
+### Integração:
 
 * Deve ser compatível com sistemas já existentes (diário eletrônico, gestão escolar, matrícula);
 
@@ -112,7 +114,7 @@ Necessidade de compatibilidade com diferentes dispositivos (computadores adminis
 
 * Criptografia de dados sensíveis.
 
-# Controle de acesso robusto como:
+### Controle de acesso robusto como:
 
 * Administrador ;
 
@@ -124,7 +126,7 @@ Necessidade de compatibilidade com diferentes dispositivos (computadores adminis
 
 * Responsável/Aluno (visualização limitada);
 
-# Disponibilidade e Confiabilidade :
+### Disponibilidade e Confiabilidade :
 
 * Deve funcionar mesmo em ambientes com internet instável;
 
@@ -138,7 +140,7 @@ Necessidade de compatibilidade com diferentes dispositivos (computadores adminis
 
 * Informar pais/alunos sobre como os dados são armazenados e usados.
 
- # Acesso Restrito:
+ ### Acesso Restrito:
 
 * Somente pessoas autorizadas podem visualizar advertências;
 
@@ -149,13 +151,13 @@ Registro de logs de acesso e alterações ;
 Algumas escolas exigem que advertências sejam guardadas por um período mínimo para fins legais.
 
 
-# Restrições Pedagógicas :
+### Restrições Pedagógicas :
 
 * Política de Disciplina da Escola ;
 
 * O sistema deve seguir a política pedagógica da instituição;
 
-# Tipos de advertência (verbal, escrita, suspensão…) devem estar de acordo com as regras internas:
+### Tipos de advertência (verbal, escrita, suspensão…) devem estar de acordo com as regras internas:
 
  * Linguagem;
 
@@ -163,7 +165,7 @@ Algumas escolas exigem que advertências sejam guardadas por um período mínimo
 
  * Evitar termos que possam causar estigmatização do aluno;
 
- #  Algumas advertências precisam de:
+ ###  Algumas advertências precisam de:
 
 *  Aprovação do coordenador;
 
@@ -171,23 +173,23 @@ Algumas escolas exigem que advertências sejam guardadas por um período mínimo
 
 *  Registro de justificativas;
 
-# Restrições Operacionais:
+### Restrições Operacionais:
 
  * Tempo de Uso :
 
 * Professores devem conseguir registrar uma advertência rapidamente (ex: em 30–60 segundos durante a aula).
 
- # Treinamento :
+ ### Treinamento :
 
 * Interface simples para minimizar a necessidade de formação extensa.
 
- # Custos :
+ ### Custos :
 
 * Deve operar dentro do orçamento da escola;
 
 * Manutenção deve ser previsível e econômica.
 
-# Restrições de Experiência do Usuário:
+### Restrições de Experiência do Usuário:
 
 *  Simplicidade ;
 
@@ -195,7 +197,7 @@ Algumas escolas exigem que advertências sejam guardadas por um período mínimo
 
 *  Acessibilidade;
 
-# Deve respeitar normas de acessibilidade digital (WCAG), como:
+### Deve respeitar normas de acessibilidade digital (WCAG), como:
 
 * leitura por leitores de tela;
 
@@ -215,7 +217,7 @@ Algumas escolas exigem que advertências sejam guardadas por um período mínimo
 
 * Auditoria interna para saber quem editou ou excluiu advertências;
 
-# Restrições de Segurança:
+### Restrições de Segurança:
 
 * Acesso estritamente controlado por perfis;
 
@@ -233,7 +235,7 @@ Algumas escolas exigem que advertências sejam guardadas por um período mínimo
 
 *  Restrições de Metodologia (Processos e Ferramentas).
 
-# Segurança:
+### Segurança:
 
 * Controle de acesso por níveis (professor, coordenação, direção);
 
