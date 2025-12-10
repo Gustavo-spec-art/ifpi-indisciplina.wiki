@@ -70,7 +70,6 @@ Medida Educativa/Corretiva;
 
 # 6. Casos de Uso
 
-
 * Indisciplina e desrespeito: Conversas excessivas em sala de aula, interrupção do professor, grosseria e falta de respeito com a comunidade escolar;
 
 * Problemas com tarefas e deveres: Não entregar trabalhos de casa, não realizar as atividades ou não cumprir com os deveres escolares de forma geral;
@@ -87,14 +86,37 @@ Medida Educativa/Corretiva;
 
 ## 6.2 Fluxo de Casos de Uso
 
-Nome | Descrição
--- | --
+Aluno: O aluno quando recebe uma advertência da escola , recebera um aviso do sistema e precisara informar o pai ou do responsável da advertência.
 
-Aluno| O aluno quando recebe uma advertência da escola , recebera um aviso do sistema e precisara informar o pai ou do responsável da advertência.
+Pais ou responsável :
+
+Professor:
+
+Coodernador:
+
+Diretor:
 
 #7. Restrições
 
-### 7.1 Restrições de Design
+* Critérios claros para aplicação: a advertência só pode ser dada quando o aluno viola regras previamente definidas;
+
+* Registro obrigatório: cada advertência deve ser documentada (data, motivo, responsável);
+
+* Proporcionalidade: a punição deve ser proporcional à falta cometida;
+
+* Direito de defesa: o aluno deve ter oportunidade de explicar sua versão;
+
+* Comunicação aos responsáveis: advertências para menores geralmente precisam ser comunicadas aos pais ou responsáveis;
+
+* Confidencialidade: informações sobre advertências não podem ser divulgadas a outros alunos;
+
+* Procedimentos padronizados: todos os funcionários devem seguir o mesmo protocolo ao aplicar advertências;
+
+* Limites de penalidades: número máximo de advertências antes de medidas mais severas (suspensão, reunião, etc.);
+
+* Imparcialidade: não pode haver discriminação; regras devem ser aplicadas igualmente para todos.
+
+##7.1 Restrições de Design
 
 ### Restrições Técnicas
 
@@ -110,7 +132,7 @@ Necessidade de compatibilidade com diferentes dispositivos (computadores adminis
 
 * Importação/exportação de dados em formatos padrão (CSV, XLSX, APIs REST).
 
- # Segurança de Dados:
+ ### Segurança de Dados:
 
 * Criptografia de dados sensíveis.
 
@@ -144,9 +166,9 @@ Necessidade de compatibilidade com diferentes dispositivos (computadores adminis
 
 * Somente pessoas autorizadas podem visualizar advertências;
 
-Registro de logs de acesso e alterações ;
+* Registro de logs de acesso e alterações ;
 
- # Arquivamento e Tempo de Retenção
+ ### Arquivamento e Tempo de Retenção
 
 Algumas escolas exigem que advertências sejam guardadas por um período mínimo para fins legais.
 
@@ -209,7 +231,7 @@ Algumas escolas exigem que advertências sejam guardadas por um período mínimo
 
 * Funcionar em navegador e dispositivos móveis.
 
-# Restrições de Relatórios e Auditoria
+### Restrições de Relatórios e Auditoria
 
 * Relatórios devem seguir os padrões da escola ou secretaria de educação;
 
