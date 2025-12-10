@@ -221,3 +221,41 @@ Backups e continuidade garantida.
 Evitar manipulação interna (aprovações e registros de alteração).
 
 7.3 Restrições de Metodologia (Processos e Ferramentas)
+
+1. Segurança
+
+Controle de acesso por níveis (professor, coordenação, direção).
+
+Criptografia dos dados e uso de HTTPS.
+
+Logs de atividades para evitar manipulação.
+
+Proteção contra invasões e falhas (backup, firewall, etc.).
+
+2. Privacidade (LGPD)
+
+Acesso restrito apenas a pessoas autorizadas.
+
+Armazenar somente dados necessários.
+
+Proteger informações sensíveis de alunos.
+
+3. Integridade dos Dados
+
+Não permitir exclusão sem justificativa.
+
+Edição limitada e rastreada.
+
+Registro confiável e não alterável de advertências.
+
+4. Operacionais
+
+Sistema deve funcionar com a infraestrutura da escola.
+
+Interface simples para uso rápido pelos professores.
+
+5. Legais e Institucionais
+
+Seguir normas da escola e legislação educacional.
+
+Manter histórico de advertências por tempo mínimo exigido
