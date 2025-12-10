@@ -77,3 +77,15 @@ Outros motivos:
 Descumprimento de regras: Violações de normas e regras internas da escola, como o uso indevido de celulares em sala de aula. 
 
 Bullying e agressões: Agressões verbais ou físicas, incluindo bullying, podem levar à advertência e, em casos reincidentes, a sanções mais graves. 
+
+6.1 Diagrama de Casos de Uso
+
+6.2 Fluxo de Casos de Uso
+
+7. Restrições
+
+7.1 Restrições de Design
+
+7.2 Restrições de Segurança
+
+7.3 Restrições de Metodologia (Processos e Ferramentas)
