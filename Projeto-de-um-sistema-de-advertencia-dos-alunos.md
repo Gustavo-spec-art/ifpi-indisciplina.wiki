@@ -51,17 +51,22 @@ Para facilitar e tornar-lo mais eficiente para a direção de ensino. e os respo
 
 Benefício para o cliente | Recursos de Suporte
 -- | --
-Armazenamento de informações dos estudantes , supervisão do ensino, registro de ocorrencias de forma digital | Elimina o uso de papéis bem como a facilidade de ter todas as informações agrupadas em uma só plataforma
-Acesso à distância  do curriculo do aluno | Por se tratar de uma plataforma web não existe a obrigatoriedade de  atendimento presencial 
+Armazenamento de informações dos estudantes , supervisão do ensino, registro de ocorrência de forma digital | Elimina o uso de papéis bem como a facilidade de ter todas as informações agrupadas em uma só plataforma
+Acesso à distância  do currículo do aluno | Por se tratar de uma plataforma web não existe a obrigatoriedade de  atendimento presencial 
 Análise em tempo real das informações da comunidade | Sistema atualizado em tempo real das informações dos estudantes
 
 5. Recursos do Produto(Funcionalidades)
 
+Nome | 
+-- | 
+
 O sistema dispõe das seguintes funcionalidades:
 
-Identificação e Detecção;
-Alerta e Notificação;
-Medida Educativa/Corretiva;
+Identificação e Detecção|
+
+Alerta e Notificação|
+
+Medida Educativa/Corretiva|
 
 6. Casos de Uso
 
