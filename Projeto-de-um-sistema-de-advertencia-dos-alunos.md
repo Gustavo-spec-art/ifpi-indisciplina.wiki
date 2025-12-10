@@ -80,6 +80,9 @@ Bullying e agressões: Agressões verbais ou físicas, incluindo bullying, podem
 
 6.1 Diagrama de Casos de Uso
 
+<img width="1280" height="720" alt="Captura de tela de 2025-12-10 14-13-23" src="https://github.com/user-attachments/assets/e4d0d994-5006-4817-86f9-c713e1275dbe" />
+
+
 6.2 Fluxo de Casos de Uso
 
 7. Restrições
