@@ -85,7 +85,139 @@ Bullying e agressões: Agressões verbais ou físicas, incluindo bullying, podem
 7. Restrições
 
 7.1 Restrições de Design
+1. Restrições Técnicas
+1.1. Infraestrutura
+
+O sistema deve funcionar com a infraestrutura disponível na escola (rede local, internet limitada, computadores antigos).
+
+Necessidade de compatibilidade com diferentes dispositivos (computadores administrativos, tablets, celulares de professores).
+
+1.2. Integração
+
+Deve ser compatível com sistemas já existentes (diário eletrônico, gestão escolar, matrícula).
+
+Importação/exportação de dados em formatos padrão (CSV, XLSX, APIs REST).
+
+1.3. Segurança de Dados
+
+Criptografia de dados sensíveis.
+
+Controle de acesso robusto como:
+
+Administrador
+
+Diretor
+
+Coordenador
+
+Professor
+
+Responsável/Aluno (visualização limitada)
+
+1.4. Disponibilidade e Confiabilidade
+
+Deve funcionar mesmo em ambientes com internet instável.
+
+Sistema precisa registrar dados com segurança para evitar perda de informações disciplinares.
+
+✅ 2. Restrições Legais e Éticas
+2.1. Privacidade (LGPD)
+
+Dados de comportamento e advertências são sensíveis → precisam ser protegidos.
+
+Coleta mínima de dados necessários.
+
+Informar pais/alunos sobre como os dados são armazenados e usados.
+
+2.2. Acesso Restrito
+
+Somente pessoas autorizadas podem visualizar advertências.
+
+Registro de logs de acesso e alterações.
+
+2.3. Arquivamento e Tempo de Retenção
+
+Algumas escolas exigem que advertências sejam guardadas por um período mínimo para fins legais.
+
+✅ 3. Restrições Pedagógicas
+3.1. Política de Disciplina da Escola
+
+O sistema deve seguir a política pedagógica da instituição.
+
+Tipos de advertência (verbal, escrita, suspensão…) devem estar de acordo com as regras internas.
+
+3.2. Linguagem
+
+Comunicação deve ser clara, não ofensiva e pedagógica.
+
+Evitar termos que possam causar estigmatização do aluno.
+
+3.3. Fluxo de Aprovação
+
+Algumas advertências precisam de:
+
+Aprovação do coordenador
+
+Assinatura de responsáveis
+
+Registro de justificativas
+
+✅ 4. Restrições Operacionais
+4.1. Tempo de Uso
+
+Professores devem conseguir registrar uma advertência rapidamente (ex: em 30–60 segundos durante a aula).
+
+4.2. Treinamento
+
+Interface simples para minimizar a necessidade de formação extensa.
+
+4.3. Custos
+
+Deve operar dentro do orçamento da escola.
+
+Manutenção deve ser previsível e econômica.
+
+✅ 5. Restrições de Experiência do Usuário
+5.1. Simplicidade
+
+Interface intuitiva, com poucos cliques para registrar e consultar ocorrências.
+
+5.2. Acessibilidade
+
+Deve respeitar normas de acessibilidade digital (WCAG), como:
+
+leitura por leitores de tela
+
+contraste adequado
+
+navegação por teclado
+
+5.3. Multiplataforma
+
+Funcionar em navegador e dispositivos móveis.
+
+✅ 6. Restrições de Relatórios e Auditoria
+
+Relatórios devem seguir os padrões da escola ou secretaria de educação.
+
+Histórico de cada aluno deve ser facilmente gerado, mas com acesso controlado.
+
+Auditoria interna para saber quem editou ou excluiu advertências.
 
 7.2 Restrições de Segurança
+
+Acesso estritamente controlado por perfis.
+
+Criptografia obrigatória em trânsito e repouso.
+
+Logs imutáveis de todas as ações.
+
+Conformidade com a LGPD.
+
+Proteção contra ataques comuns.
+
+Backups e continuidade garantida.
+
+Evitar manipulação interna (aprovações e registros de alteração).
 
 7.3 Restrições de Metodologia (Processos e Ferramentas)
