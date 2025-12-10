@@ -57,18 +57,17 @@ Análise em tempo real das informações da comunidade | Sistema atualizado em t
 
 5. Recursos do Produto(Funcionalidades)
 
-Nome | 
--- | 
-
 O sistema dispõe das seguintes funcionalidades:
 
-Identificação e Detecção|
+Identificação e Detecção;
 
-Alerta e Notificação|
+Alerta e Notificação;
 
-Medida Educativa/Corretiva|
+Medida Educativa/Corretiva;
+
 
 6. Casos de Uso
+
 
 Indisciplina e desrespeito: Conversas excessivas em sala de aula, interrupção do professor, grosseria e falta de respeito com a comunidade escolar. 
 
@@ -98,43 +97,43 @@ Nome | Descrição
 
 7.1 Restrições de Design
 
-1. Restrições Técnicas
+# Restrições Técnicas
 
- Infraestrutura
+* Infraestrutura
 
 O sistema deve funcionar com a infraestrutura disponível na escola (rede local, internet limitada, computadores antigos).
 
 Necessidade de compatibilidade com diferentes dispositivos (computadores administrativos, tablets, celulares de professores).
 
- Integração
+* Integração
 
 Deve ser compatível com sistemas já existentes (diário eletrônico, gestão escolar, matrícula).
 
 Importação/exportação de dados em formatos padrão (CSV, XLSX, APIs REST).
 
- Segurança de Dados
+* Segurança de Dados
 
 Criptografia de dados sensíveis.
 
 Controle de acesso robusto como:
 
-Administrador
+Administrador ;
 
-Diretor
+Diretor;
 
-Coordenador
+Coordenador;
 
-Professor
+Professor;
 
-Responsável/Aluno (visualização limitada)
+Responsável/Aluno (visualização limitada);
 
-Disponibilidade e Confiabilidade
+# Disponibilidade e Confiabilidade :
 
 Deve funcionar mesmo em ambientes com internet instável.
 
 Sistema precisa registrar dados com segurança para evitar perda de informações disciplinares.
 
- Privacidade (LGPD)
+* Privacidade (LGPD)
 
 Dados de comportamento e advertências são sensíveis → precisam ser protegidos.
 
@@ -142,135 +141,133 @@ Coleta mínima de dados necessários.
 
 Informar pais/alunos sobre como os dados são armazenados e usados.
 
- Acesso Restrito
+ # Acesso Restrito:
 
-Somente pessoas autorizadas podem visualizar advertências.
+Somente pessoas autorizadas podem visualizar advertências;
 
-Registro de logs de acesso e alterações.
+Registro de logs de acesso e alterações ;
 
- Arquivamento e Tempo de Retenção
+ # Arquivamento e Tempo de Retenção
 
 Algumas escolas exigem que advertências sejam guardadas por um período mínimo para fins legais.
 
 
-Restrições Pedagógicas
+Restrições Pedagógicas :
 
- Política de Disciplina da Escola
+* Política de Disciplina da Escola ;
 
-O sistema deve seguir a política pedagógica da instituição.
+* O sistema deve seguir a política pedagógica da instituição.
 
-Tipos de advertência (verbal, escrita, suspensão…) devem estar de acordo com as regras internas.
+Tipos de advertência (verbal, escrita, suspensão…) devem estar de acordo com as regras internas:
 
- Linguagem
+ * Linguagem;
 
-Comunicação deve ser clara, não ofensiva e pedagógica.
+*  Comunicação deve ser clara, não ofensiva e pedagógica;
 
-Evitar termos que possam causar estigmatização do aluno.
+ * Evitar termos que possam causar estigmatização do aluno;
 
-Fluxo de Aprovação
+ #  Algumas advertências precisam de:
 
-Algumas advertências precisam de:
+*  Aprovação do coordenador;
 
-Aprovação do coordenador
+ *  Assinatura de responsáveis;
 
-Assinatura de responsáveis
+*  Registro de justificativas;
 
-Registro de justificativas
+# Restrições Operacionais:
 
- Restrições Operacionais
- Tempo de Uso
+ * Tempo de Uso :
 
-Professores devem conseguir registrar uma advertência rapidamente (ex: em 30–60 segundos durante a aula).
+* Professores devem conseguir registrar uma advertência rapidamente (ex: em 30–60 segundos durante a aula).
 
- Treinamento
+ # Treinamento :
 
-Interface simples para minimizar a necessidade de formação extensa.
+* Interface simples para minimizar a necessidade de formação extensa.
 
- Custos
+ # Custos :
 
-Deve operar dentro do orçamento da escola.
+* Deve operar dentro do orçamento da escola;
 
-Manutenção deve ser previsível e econômica.
+* Manutenção deve ser previsível e econômica.
 
- Restrições de Experiência do Usuário
- Simplicidade
+# Restrições de Experiência do Usuário:
 
-Interface intuitiva, com poucos cliques para registrar e consultar ocorrências.
+*  Simplicidade ;
 
- Acessibilidade
+* Interface intuitiva, com poucos cliques para registrar e consultar ocorrências;
 
-Deve respeitar normas de acessibilidade digital (WCAG), como:
+*  Acessibilidade;
 
-leitura por leitores de tela
+# Deve respeitar normas de acessibilidade digital (WCAG), como:
 
-contraste adequado
+* leitura por leitores de tela;
 
-navegação por teclado
+* contraste adequado;
 
- Multiplataforma
+* navegação por teclado;
 
-Funcionar em navegador e dispositivos móveis.
+*  Multiplataforma;
 
- Restrições de Relatórios e Auditoria
+* Funcionar em navegador e dispositivos móveis.
 
-Relatórios devem seguir os padrões da escola ou secretaria de educação.
+# Restrições de Relatórios e Auditoria
 
-Histórico de cada aluno deve ser facilmente gerado, mas com acesso controlado.
+* Relatórios devem seguir os padrões da escola ou secretaria de educação;
 
-Auditoria interna para saber quem editou ou excluiu advertências.
+* Histórico de cada aluno deve ser facilmente gerado, mas com acesso controlado;
 
-Restrições de Segurança
+* Auditoria interna para saber quem editou ou excluiu advertências;
 
-Acesso estritamente controlado por perfis.
+# Restrições de Segurança:
 
-Criptografia obrigatória em trânsito e repouso.
+* Acesso estritamente controlado por perfis;
 
-Logs imutáveis de todas as ações.
+* Criptografia obrigatória em trânsito e repouso;
 
-Conformidade com a LGPD.
+* Logs imutáveis de todas as ações;
 
-Proteção contra ataques comuns.
+* Conformidade com a LGPD;
 
-Backups e continuidade garantida.
+* Proteção contra ataques comuns;
 
-Evitar manipulação interna (aprovações e registros de alteração).
+* Backups e continuidade garantida;
 
- Restrições de Metodologia (Processos e Ferramentas)
+* Evitar manipulação interna (aprovações e registros de alteração);
 
- Segurança
+*  Restrições de Metodologia (Processos e Ferramentas).
 
-Controle de acesso por níveis (professor, coordenação, direção).
+# Segurança:
 
-Criptografia dos dados e uso de HTTPS.
+* Controle de acesso por níveis (professor, coordenação, direção);
 
-Logs de atividades para evitar manipulação.
+* Criptografia dos dados e uso de HTTPS;
 
-Proteção contra invasões e falhas (backup, firewall, etc.).
+* Logs de atividades para evitar manipulação;
 
-Privacidade (LGPD)
+* Proteção contra invasões e falhas (backup, firewall, etc.);
 
-Acesso restrito apenas a pessoas autorizadas.
+* Privacidade (LGPD);
 
-Armazenar somente dados necessários.
+* Acesso restrito apenas a pessoas autorizadas;
 
-Proteger informações sensíveis de alunos.
+* Armazenar somente dados necessários;
 
- Integridade dos Dados
+* Proteger informações sensíveis de alunos;
 
-Não permitir exclusão sem justificativa.
+*  Integridade dos Dados;
 
-Edição limitada e rastreada.
+* Não permitir exclusão sem justificativa;
 
-Registro confiável e não alterável de advertências.
+* Edição limitada e rastreada;
 
- Operacionais
+* Registro confiável e não alterável de advertências.
 
-Sistema deve funcionar com a infraestrutura da escola.
+# Operacionais :
 
-Interface simples para uso rápido pelos professores.
+* Sistema deve funcionar com a infraestrutura da escola ;
 
- Legais e Institucionais
+* Interface simples para uso rápido pelos professores;
 
-Seguir normas da escola e legislação educacional.
+* Seguir normas da escola e legislação educacional;
 
-Manter histórico de advertências por tempo mínimo exigido
+* Manter histórico de advertências por tempo mínimo exigido.
