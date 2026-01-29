@@ -10,13 +10,13 @@ A seguir, uma descrição detalhada de cada classe, suas responsabilidades e atr
 |Classe|Descrição|Atributos Principais|
 |------|---------|--------------------|
 |Aluno|Representa o estudante que cometeu a infração.|matricula,curso,responsável|
-|List|.|Parentesco,Assinatura,Vizualizar historico|
-|Historico|.|Evento,Registros,Datalog|
-|Curso|.|Nome do Curso, Periodo|
-|Servidor||Tarefa,Cargo, Visualizar o historico|
-|Cargo|.|Nome do Cargo , Departamento ,Nivel de acesso|
-|Penalidade|.|Tipo de Penalidade ,Duração da Punição, Datas da Punição|
-|Infração|.|Data de ocorrencia,infração,Gravidade|
+|List|Representa o acesso ao sistema ,tanto do resposavel como o do aluno , aonde  pode ver o historico do aluno sobre a escola e certas çoes .|Parentesco,Assinatura,Vizualizar historico|
+|Historico|Armazena o historico e faltas advertencias e outras coisas em relação ao aluno.|Evento,Registros,Datalog|
+|Curso|Informa qual area o estudante esta ingressado , além de falar qual é o periodo que ele está.|Nome do Curso, Periodo|
+|Servidor|Inforam os cargos de cada um dos funcionarios e preofessores de cda materia , e o historico de aulas administradas  |Tarefa,Cargo, Visualizar o historico|
+|Cargo|Organiza para os funcionarios e professores suas cargas horarias ,.|Nome do Cargo , Departamento ,Nivel de acesso|
+|Penalidade|Relatar o tipo da penalidade , e informa a quantidade de tempo da mesma , e separa se é grave ou não.|Tipo de Penalidade ,Duração da Punição, Datas da Punição|
+|Infração|Relatar o tipo da infraçao, e informa a quantidade de tempo da mesma , e informa se é grave ou não.|Data de ocorrencia,infração,Gravidade|
 
 
 
