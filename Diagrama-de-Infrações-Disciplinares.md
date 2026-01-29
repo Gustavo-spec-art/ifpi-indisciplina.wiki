@@ -9,8 +9,16 @@ A seguir, uma descrição detalhada de cada classe, suas responsabilidades e atr
 
 |Classe|Descrição|Atributos Principais|
 |------|---------|--------------------|
-|Pessoa|Superclasse abstrata que representa qualquer pessoa que interage com o sistema.|Nome, email, telefone,cpf|
-|Aluno|Subclasse de Pessoa. Representa o estudante que cometeu a infração.|matricula, turma|
+|Aluno|Representa o estudante que cometeu a infração.|matricula,curso,responsável|
+|List|.|Parentesco,Assinatura,Vizualizar historico|
+|Historico|.|Evento,Registros,Datalog|
+|Curso|.|Nome do Curso, Periodo|
+|Servidor||Tarefa,Cargo, Visualizar o historico|
+|Cargo|.|Nome do Cargo , Departamento ,Nivel de acesso|
+|Penalidade|.|Tipo de Penalidade ,Duração da Punição, Datas da Punição|
+|Infração|.|Data de ocorrencia,infração,Gravidade|
+
+
 
 # 4. Dicionário de Dados
 Esta seção detalha os atributos de cada classe, incluindo tipo de dado, descrição e regras de negócio.
