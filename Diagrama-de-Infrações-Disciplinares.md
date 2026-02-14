@@ -45,3 +45,6 @@ Esta seção detalha os atributos de cada classe, incluindo tipo de dado, descri
 ||||||
 |Infração|String(100)|Relatar o tipo da infraçao, e informa a quantidade de tempo da mesma , e informa se é grave ou não.|Associação.|
 ||||||
+
+#5 . Diagrama de classes 
+[1ª Versão do Diagrama de Classe atualizado.drawio - draw.io.html](https://github.com/user-attachments/files/25317132/1.Versao.do.Diagrama.de.Classe.atualizado.drawio.-.draw.io.html)
