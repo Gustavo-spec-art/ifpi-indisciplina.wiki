@@ -47,4 +47,4 @@ Esta seção detalha os atributos de cada classe, incluindo tipo de dado, descri
 ||||||
 
 #5 . Diagrama de classes 
-<img width="1191" height="1240" alt="1ª Versão do Diagrama de Classe atualizado drawio" src="https://github.com/user-attachments/assets/0d0e02c4-67a0-45ad-b08e-a16a6be86edc" />
+<img width="864" height="897" alt="Captura de tela 2026-02-14 143648" src="https://github.com/user-attachments/assets/0c5037ee-717c-4056-8e68-b93313149d3f" />
