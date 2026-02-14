@@ -10,8 +10,7 @@ A seguir, uma descrição detalhada de cada classe, suas responsabilidades e atr
 |Classe|Descrição|Atributos Principais|
 |------|---------|--------------------|
 |Aluno|Representa o estudante que cometeu a infração.|matricula,curso,responsável|
-|List|Representa o acesso ao sistema ,tanto do resposavel como o do aluno , aonde  pode ver o historico do aluno sobre a escola|
-|Parentesco,Assinatura,Vizualizar historico|Parentesco, Assinatura, Ver historico|
+|List|Representa o acesso ao sistema ,tanto do resposavel como o do aluno , aonde  pode ver o historico do aluno sobre a escola|Parentesco, Assinatura, Ver historico|
 |Historico|Armazena o historico e faltas advertencias e outras coisas em relação ao aluno.|Evento,Registros,Datalog|
 |Curso|Informa qual area o estudante esta ingressado , além de falar qual é o periodo que ele está.|Nome do Curso, Periodo|
 |Servidor|Informa os cargos de cada um dos funcionarios e professores de cada materia , e o historico de aulas administradas|Tarefa,Cargo, Visualizar o historico|
