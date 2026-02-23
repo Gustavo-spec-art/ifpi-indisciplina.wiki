@@ -50,43 +50,4 @@ Esta seção detalha os atributos de cada classe, incluindo tipo de dado, descri
 
 ## 5. Diagrama de Classes
 
-Abaixo está a representação visual das classes e seus relacionamentos (Renderizado via Mermaid).
-
-```mermaid
-classDiagram
-    class Aluno {
-        +String nome
-        +String matricula
-        +String email
-    }
-    class Curso {
-        +String nome_curso
-        +String id_curso
-    }
-    class Servidor {
-        +String nome_servidor
-        +String cargo_atual
-        +String historico_aulas
-    }
-    class Historico {
-        +String id_historico
-        +Text lista_notas
-    }
-    class Penalidade {
-        +String tipo_penalidade
-        +String tempo_duracao
-    }
-    class Infracao {
-        +String descricao
-        +String gravidade
-    }
-
-    Aluno "1" -- "1" Historico : possui
-    Aluno "*" -- "1" Curso : matriculado
-    Servidor "1" -- "*" Cargo : exerce
-    Aluno "1" -- "*" Infracao : comete
-    Infracao "1" -- "1" Penalidade : gera
-#
-
-#5 . Diagrama de classes 
 <img width="864" height="897" alt="Captura de tela 2026-02-14 143648" src="https://github.com/user-attachments/assets/0c5037ee-717c-4056-8e68-b93313149d3f" />
